@@ -1,0 +1,82 @@
+2025-12-04 16:44:49,557 | INFO | Building LIMIT order for BTCUSDT SELL 1.0 @ 50000.0
+2025-12-04 16:44:49,559 | DEBUG | Signing params: symbol=BTCUSDT&side=SELL&type=LIMIT&quantity=1.0&price=50000.0&timeInForce=GTC&recvWindow=5000&timestamp=1764846889557
+2025-12-04 16:44:49,559 | DEBUG | Generated signature: 9ebc83021c2aaa386b39d3fac9b861889fbde4eb180896a9388db3fd6e278950
+2025-12-04 16:44:49,559 | DEBUG | Final LIMIT params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 1.0, 'price': 50000.0, 'timeInForce': 'GTC', 'recvWindow': 5000, 'timestamp': 1764846889557, 'signature': '9ebc83021c2aaa386b39d3fac9b861889fbde4eb180896a9388db3fd6e278950'}
+2025-12-04 16:44:50,061 | INFO | Sending request to Binance...
+2025-12-04 16:44:50,062 | DEBUG | POST URL: https://testnet.binancefuture.com/fapi/v1/order
+2025-12-04 16:44:50,062 | DEBUG | POST PARAMS: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 1.0, 'price': 50000.0, 'timeInForce': 'GTC', 'recvWindow': 5000, 'timestamp': 1764846889557, 'signature': '9ebc83021c2aaa386b39d3fac9b861889fbde4eb180896a9388db3fd6e278950'}
+2025-12-04 16:44:50,065 | DEBUG | Starting new HTTPS connection (1): testnet.binancefuture.com:443
+2025-12-04 16:44:51,472 | DEBUG | https://testnet.binancefuture.com:443 "POST /fapi/v1/order?symbol=BTCUSDT&side=SELL&type=LIMIT&quantity=1.0&price=50000.0&timeInForce=GTC&recvWindow=5000&timestamp=1764846889557&signature=9ebc83021c2aaa386b39d3fac9b861889fbde4eb180896a9388db3fd6e278950 HTTP/1.1" 400 64
+2025-12-04 16:44:51,472 | DEBUG | Raw Response: {"code":-4024,"msg":"Limit price can't be lower than 88510.63."}
+2025-12-04 16:45:08,863 | INFO | Building LIMIT order for BTCUSDT SELL 0.1 @ 50000.0
+2025-12-04 16:45:08,864 | DEBUG | Signing params: symbol=BTCUSDT&side=SELL&type=LIMIT&quantity=0.1&price=50000.0&timeInForce=GTC&recvWindow=5000&timestamp=1764846908863
+2025-12-04 16:45:08,864 | DEBUG | Generated signature: 8eeca4329643949d460a5cf99c35d1282d2a71611b27f1cd42009a6411c926ca
+2025-12-04 16:45:08,864 | DEBUG | Final LIMIT params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.1, 'price': 50000.0, 'timeInForce': 'GTC', 'recvWindow': 5000, 'timestamp': 1764846908863, 'signature': '8eeca4329643949d460a5cf99c35d1282d2a71611b27f1cd42009a6411c926ca'}
+2025-12-04 16:45:09,366 | INFO | Sending request to Binance...
+2025-12-04 16:45:09,366 | DEBUG | POST URL: https://testnet.binancefuture.com/fapi/v1/order
+2025-12-04 16:45:09,366 | DEBUG | POST PARAMS: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.1, 'price': 50000.0, 'timeInForce': 'GTC', 'recvWindow': 5000, 'timestamp': 1764846908863, 'signature': '8eeca4329643949d460a5cf99c35d1282d2a71611b27f1cd42009a6411c926ca'}
+2025-12-04 16:45:09,367 | DEBUG | Starting new HTTPS connection (1): testnet.binancefuture.com:443
+2025-12-04 16:45:10,415 | DEBUG | https://testnet.binancefuture.com:443 "POST /fapi/v1/order?symbol=BTCUSDT&side=SELL&type=LIMIT&quantity=0.1&price=50000.0&timeInForce=GTC&recvWindow=5000&timestamp=1764846908863&signature=8eeca4329643949d460a5cf99c35d1282d2a71611b27f1cd42009a6411c926ca HTTP/1.1" 400 64
+2025-12-04 16:45:10,416 | DEBUG | Raw Response: {"code":-4024,"msg":"Limit price can't be lower than 88542.38."}
+2025-12-04 16:45:29,506 | INFO | Building LIMIT order for BTCUSDT SELL 0.1 @ 88542.9
+2025-12-04 16:45:29,507 | DEBUG | Signing params: symbol=BTCUSDT&side=SELL&type=LIMIT&quantity=0.1&price=88542.9&timeInForce=GTC&recvWindow=5000&timestamp=1764846929506
+2025-12-04 16:45:29,507 | DEBUG | Generated signature: 3ea56aa1872b4d53e776b9d23ce0d7a3b36d2b2d087b3f68ba968b6ed83fc792
+2025-12-04 16:45:29,507 | DEBUG | Final LIMIT params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.1, 'price': 88542.9, 'timeInForce': 'GTC', 'recvWindow': 5000, 'timestamp': 1764846929506, 'signature': '3ea56aa1872b4d53e776b9d23ce0d7a3b36d2b2d087b3f68ba968b6ed83fc792'}
+2025-12-04 16:45:30,008 | INFO | Sending request to Binance...
+2025-12-04 16:45:30,009 | DEBUG | POST URL: https://testnet.binancefuture.com/fapi/v1/order
+2025-12-04 16:45:30,009 | DEBUG | POST PARAMS: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.1, 'price': 88542.9, 'timeInForce': 'GTC', 'recvWindow': 5000, 'timestamp': 1764846929506, 'signature': '3ea56aa1872b4d53e776b9d23ce0d7a3b36d2b2d087b3f68ba968b6ed83fc792'}
+2025-12-04 16:45:30,010 | DEBUG | Starting new HTTPS connection (1): testnet.binancefuture.com:443
+2025-12-04 16:45:31,101 | DEBUG | https://testnet.binancefuture.com:443 "POST /fapi/v1/order?symbol=BTCUSDT&side=SELL&type=LIMIT&quantity=0.1&price=88542.9&timeInForce=GTC&recvWindow=5000&timestamp=1764846929506&signature=3ea56aa1872b4d53e776b9d23ce0d7a3b36d2b2d087b3f68ba968b6ed83fc792 HTTP/1.1" 200 None
+2025-12-04 16:45:31,101 | DEBUG | Raw Response: {"orderId":10632296289,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"D4z8xe6MNwoYR9c6jaz6Uk","price":"88542.90","avgPrice":"0.00","origQty":"0.100","executedQty":"0.000","cumQty":"0.000","cumQuote":"0.00000","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updateTime":1764846930080}
+2025-12-04 16:45:48,416 | ERROR | Unsupported order type
+2025-12-04 16:45:56,640 | ERROR | Unsupported order type
+2025-12-04 16:48:53,672 | INFO | Building STOP-LIMIT order BTCUSDT BUY qty=0.001 price=50000.0 stop=51000.0
+2025-12-04 16:48:53,672 | DEBUG | Signing params: symbol=BTCUSDT&side=BUY&type=STOP&quantity=0.001&price=50000.0&stopPrice=51000.0&timeInForce=GTC&recvWindow=5000&timestamp=1764847133671
+2025-12-04 16:48:53,672 | DEBUG | Generated signature: d3f7ec8310d1ed1b07bd48c6af8570dbaf51f6af434e81092ad54e1aade22201
+2025-12-04 16:48:53,673 | DEBUG | Final STOP-LIMIT params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP', 'quantity': 0.001, 'price': 50000.0, 'stopPrice': 51000.0, 'timeInForce': 'GTC', 'recvWindow': 5000, 'timestamp': 1764847133671, 'signature': 'd3f7ec8310d1ed1b07bd48c6af8570dbaf51f6af434e81092ad54e1aade22201'}
+2025-12-04 16:48:54,174 | INFO | Sending request to Binance...
+2025-12-04 16:48:54,174 | DEBUG | POST URL: https://testnet.binancefuture.com/fapi/v1/order
+2025-12-04 16:48:54,174 | DEBUG | POST PARAMS: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP', 'quantity': 0.001, 'price': 50000.0, 'stopPrice': 51000.0, 'timeInForce': 'GTC', 'recvWindow': 5000, 'timestamp': 1764847133671, 'signature': 'd3f7ec8310d1ed1b07bd48c6af8570dbaf51f6af434e81092ad54e1aade22201'}
+2025-12-04 16:48:54,177 | DEBUG | Starting new HTTPS connection (1): testnet.binancefuture.com:443
+2025-12-04 16:48:55,701 | DEBUG | https://testnet.binancefuture.com:443 "POST /fapi/v1/order?symbol=BTCUSDT&side=BUY&type=STOP&quantity=0.001&price=50000.0&stopPrice=51000.0&timeInForce=GTC&recvWindow=5000&timestamp=1764847133671&signature=d3f7ec8310d1ed1b07bd48c6af8570dbaf51f6af434e81092ad54e1aade22201 HTTP/1.1" 400 100
+2025-12-04 16:48:55,701 | DEBUG | Raw Response: {"code":-4164,"msg":"Order's notional must be no smaller than 100 (unless you choose reduce only)."}
+2025-12-04 16:49:32,205 | INFO | Building STOP-LIMIT order BTCUSDT BUY qty=100.0 price=50000.0 stop=51000.0
+2025-12-04 16:49:32,205 | DEBUG | Signing params: symbol=BTCUSDT&side=BUY&type=STOP&quantity=100.0&price=50000.0&stopPrice=51000.0&timeInForce=GTC&recvWindow=5000&timestamp=1764847172205
+2025-12-04 16:49:32,205 | DEBUG | Generated signature: 1c6d3d796bcad3fb64a3e3e0c3a9cd3b1d821cb6b34486cb690cea4ff4baeb60
+2025-12-04 16:49:32,205 | DEBUG | Final STOP-LIMIT params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP', 'quantity': 100.0, 'price': 50000.0, 'stopPrice': 51000.0, 'timeInForce': 'GTC', 'recvWindow': 5000, 'timestamp': 1764847172205, 'signature': '1c6d3d796bcad3fb64a3e3e0c3a9cd3b1d821cb6b34486cb690cea4ff4baeb60'}
+2025-12-04 16:49:32,707 | INFO | Sending request to Binance...
+2025-12-04 16:49:32,707 | DEBUG | POST URL: https://testnet.binancefuture.com/fapi/v1/order
+2025-12-04 16:49:32,707 | DEBUG | POST PARAMS: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP', 'quantity': 100.0, 'price': 50000.0, 'stopPrice': 51000.0, 'timeInForce': 'GTC', 'recvWindow': 5000, 'timestamp': 1764847172205, 'signature': '1c6d3d796bcad3fb64a3e3e0c3a9cd3b1d821cb6b34486cb690cea4ff4baeb60'}
+2025-12-04 16:49:32,709 | DEBUG | Starting new HTTPS connection (1): testnet.binancefuture.com:443
+2025-12-04 16:49:33,692 | DEBUG | https://testnet.binancefuture.com:443 "POST /fapi/v1/order?symbol=BTCUSDT&side=BUY&type=STOP&quantity=100.0&price=50000.0&stopPrice=51000.0&timeInForce=GTC&recvWindow=5000&timestamp=1764847172205&signature=1c6d3d796bcad3fb64a3e3e0c3a9cd3b1d821cb6b34486cb690cea4ff4baeb60 HTTP/1.1" 400 46
+2025-12-04 16:49:33,693 | DEBUG | Raw Response: {"code":-2019,"msg":"Margin is insufficient."}
+2025-12-04 16:49:48,465 | INFO | Building STOP-LIMIT order BTCUSDT BUY qty=100.0 price=50000000000000.0 stop=51000.0
+2025-12-04 16:49:48,466 | DEBUG | Signing params: symbol=BTCUSDT&side=BUY&type=STOP&quantity=100.0&price=50000000000000.0&stopPrice=51000.0&timeInForce=GTC&recvWindow=5000&timestamp=1764847188465
+2025-12-04 16:49:48,466 | DEBUG | Generated signature: 841274186a3811aa09077c3485a240a6e42ecbd641e0ef5f2add904f73a1cc31
+2025-12-04 16:49:48,466 | DEBUG | Final STOP-LIMIT params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP', 'quantity': 100.0, 'price': 50000000000000.0, 'stopPrice': 51000.0, 'timeInForce': 'GTC', 'recvWindow': 5000, 'timestamp': 1764847188465, 'signature': '841274186a3811aa09077c3485a240a6e42ecbd641e0ef5f2add904f73a1cc31'}
+2025-12-04 16:49:48,967 | INFO | Sending request to Binance...
+2025-12-04 16:49:48,968 | DEBUG | POST URL: https://testnet.binancefuture.com/fapi/v1/order
+2025-12-04 16:49:48,968 | DEBUG | POST PARAMS: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP', 'quantity': 100.0, 'price': 50000000000000.0, 'stopPrice': 51000.0, 'timeInForce': 'GTC', 'recvWindow': 5000, 'timestamp': 1764847188465, 'signature': '841274186a3811aa09077c3485a240a6e42ecbd641e0ef5f2add904f73a1cc31'}
+2025-12-04 16:49:48,969 | DEBUG | Starting new HTTPS connection (1): testnet.binancefuture.com:443
+2025-12-04 16:49:49,769 | DEBUG | https://testnet.binancefuture.com:443 "POST /fapi/v1/order?symbol=BTCUSDT&side=BUY&type=STOP&quantity=100.0&price=50000000000000.0&stopPrice=51000.0&timeInForce=GTC&recvWindow=5000&timestamp=1764847188465&signature=841274186a3811aa09077c3485a240a6e42ecbd641e0ef5f2add904f73a1cc31 HTTP/1.1" 400 52
+2025-12-04 16:49:49,770 | DEBUG | Raw Response: {"code":-4002,"msg":"Price greater than max price."}
+2025-12-04 16:50:00,508 | INFO | Building STOP-LIMIT order BTCUSDT BUY qty=10.0 price=500000.0 stop=51000.0
+2025-12-04 16:50:00,509 | DEBUG | Signing params: symbol=BTCUSDT&side=BUY&type=STOP&quantity=10.0&price=500000.0&stopPrice=51000.0&timeInForce=GTC&recvWindow=5000&timestamp=1764847200508
+2025-12-04 16:50:00,509 | DEBUG | Generated signature: b88ba09bc6522632721215d021e2837d072e0449c088582d5e5de344d7fcaf05
+2025-12-04 16:50:00,509 | DEBUG | Final STOP-LIMIT params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP', 'quantity': 10.0, 'price': 500000.0, 'stopPrice': 51000.0, 'timeInForce': 'GTC', 'recvWindow': 5000, 'timestamp': 1764847200508, 'signature': 'b88ba09bc6522632721215d021e2837d072e0449c088582d5e5de344d7fcaf05'}
+2025-12-04 16:50:01,011 | INFO | Sending request to Binance...
+2025-12-04 16:50:01,011 | DEBUG | POST URL: https://testnet.binancefuture.com/fapi/v1/order
+2025-12-04 16:50:01,011 | DEBUG | POST PARAMS: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP', 'quantity': 10.0, 'price': 500000.0, 'stopPrice': 51000.0, 'timeInForce': 'GTC', 'recvWindow': 5000, 'timestamp': 1764847200508, 'signature': 'b88ba09bc6522632721215d021e2837d072e0449c088582d5e5de344d7fcaf05'}
+2025-12-04 16:50:01,012 | DEBUG | Starting new HTTPS connection (1): testnet.binancefuture.com:443
+2025-12-04 16:50:02,058 | DEBUG | https://testnet.binancefuture.com:443 "POST /fapi/v1/order?symbol=BTCUSDT&side=BUY&type=STOP&quantity=10.0&price=500000.0&stopPrice=51000.0&timeInForce=GTC&recvWindow=5000&timestamp=1764847200508&signature=b88ba09bc6522632721215d021e2837d072e0449c088582d5e5de344d7fcaf05 HTTP/1.1" 400 61
+2025-12-04 16:50:02,058 | DEBUG | Raw Response: {"code":-4183,"msg":"Limit price can't be higher than 53550"}
+2025-12-04 16:50:17,174 | INFO | Building STOP-LIMIT order BTCUSDT BUY qty=10.0 price=50000.0 stop=51000.0
+2025-12-04 16:50:17,174 | DEBUG | Signing params: symbol=BTCUSDT&side=BUY&type=STOP&quantity=10.0&price=50000.0&stopPrice=51000.0&timeInForce=GTC&recvWindow=5000&timestamp=1764847217174
+2025-12-04 16:50:17,174 | DEBUG | Generated signature: eb0426046ada54898eff924fe84b0f5b68ce22ce7efc3d967ee05f4fce884079
+2025-12-04 16:50:17,175 | DEBUG | Final STOP-LIMIT params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP', 'quantity': 10.0, 'price': 50000.0, 'stopPrice': 51000.0, 'timeInForce': 'GTC', 'recvWindow': 5000, 'timestamp': 1764847217174, 'signature': 'eb0426046ada54898eff924fe84b0f5b68ce22ce7efc3d967ee05f4fce884079'}
+2025-12-04 16:50:17,676 | INFO | Sending request to Binance...
+2025-12-04 16:50:17,676 | DEBUG | POST URL: https://testnet.binancefuture.com/fapi/v1/order
+2025-12-04 16:50:17,676 | DEBUG | POST PARAMS: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP', 'quantity': 10.0, 'price': 50000.0, 'stopPrice': 51000.0, 'timeInForce': 'GTC', 'recvWindow': 5000, 'timestamp': 1764847217174, 'signature': 'eb0426046ada54898eff924fe84b0f5b68ce22ce7efc3d967ee05f4fce884079'}
+2025-12-04 16:50:17,678 | DEBUG | Starting new HTTPS connection (1): testnet.binancefuture.com:443
+2025-12-04 16:50:18,749 | DEBUG | https://testnet.binancefuture.com:443 "POST /fapi/v1/order?symbol=BTCUSDT&side=BUY&type=STOP&quantity=10.0&price=50000.0&stopPrice=51000.0&timeInForce=GTC&recvWindow=5000&timestamp=1764847217174&signature=eb0426046ada54898eff924fe84b0f5b68ce22ce7efc3d967ee05f4fce884079 HTTP/1.1" 400 46
+2025-12-04 16:50:18,750 | DEBUG | Raw Response: {"code":-2019,"msg":"Margin is insufficient."}
